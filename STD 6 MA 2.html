@@ -1,0 +1,1335 @@
+<a href="https://drive.google.com/file/d/17dIy5mc5KrGd8sn5-jGtycqhBiP4p1nG/view?usp=sharing"><!DOCTYPE html>
+<html lang="gu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ધોરણ ૬ ગણિત - પ્રકરણ ૨: રેખાઓ અને ખૂણાઓ | Arunogyan સ્પેશિયલ</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts for premium Gujarati and modern numbers -->
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Vadodara:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', 'Hind Vadodara', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .tab-btn.active {
+            border-color: #6366f1;
+            color: #4f46e5;
+            background: linear-gradient(135deg, #f5f3ff 0%, #e0e7ff 100%);
+            box-shadow: 0 4px 15px rgba(99, 102, 241, 0.15);
+        }
+        .gradient-border {
+            position: relative;
+            border-radius: 1rem;
+            background: linear-gradient(white, white) padding-box,
+                        linear-gradient(135deg, #4f46e5, #ec4899, #f59e0b) border-box;
+            border: 3px solid transparent;
+        }
+        .rainbow-text {
+            background: linear-gradient(135deg, #4f46e5, #ec4899, #f59e0b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col">
+
+    <!-- Premium Glow Header Navbar -->
+    <nav class="bg-white/80 backdrop-blur-md border-b border-slate-200 sticky top-0 z-50 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex items-center space-x-3">
+                    <div class="bg-gradient-to-tr from-indigo-600 via-purple-600 to-pink-500 text-white p-3 rounded-2xl shadow-lg shadow-indigo-100">
+                        <i class="fa-solid fa-compass-drafting text-2xl animate-spin-slow"></i>
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-extrabold text-pink-600 tracking-wider uppercase block">નવો અભ્યાસક્રમ ૨૦૨૬</span>
+                        <h1 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">ધોરણ ૬ | ગણિતશાસ્ત્ર</h1>
+                    </div>
+                </div>
+                <div class="hidden lg:flex items-center space-x-4">
+                    <a href="https://www.blogger.com/blog/posts/7874056882573718914" target="_blank" class="px-4 py-2 text-sm font-semibold text-slate-600 hover:text-indigo-600 transition flex items-center gap-2 border border-slate-200 rounded-xl bg-slate-50 hover:bg-white">
+                        <i class="fa-solid fa-globe text-indigo-600"></i> Arunogyan બ્લોગ
+                    </a>
+                    <a href="https://chat.whatsapp.com/KNwEcT49Q6I1r5dKxM6J3n" target="_blank" class="px-5 py-3 bg-gradient-to-r from-emerald-500 to-teal-600 text-white text-sm font-bold rounded-xl hover:opacity-95 transition shadow-lg shadow-emerald-100 flex items-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-lg animate-bounce"></i> વ્હોટ્સએપ ગ્રૂપ જોડાઓ
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Super Attractive Creative Hero Section -->
+    <header class="bg-gradient-to-br from-indigo-950 via-slate-900 to-purple-950 text-white py-14 px-4 shadow-inner relative overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,#4338ca50,transparent_50%)]"></div>
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_80%_80%,#db277730,transparent_50%)]"></div>
+        <div class="absolute inset-0 bg-[linear-gradient(to_right,#80808008_1px,transparent_1px),linear-gradient(to_bottom,#80808008_1px,transparent_1px)] bg-[size:30px_30px]"></div>
+        <div class="max-w-5xl mx-auto text-center relative z-10 space-y-4">
+            <span class="bg-indigo-500/20 text-indigo-200 px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider border border-indigo-400/30">પ્રકરણ - ૨ (રેખાઓ અને ખૂણાઓ)</span>
+            <h2 class="text-3xl sm:text-5xl font-black tracking-tight leading-tight">ભૂમિતિના પાયાના ખ્યાલો અને લાઈવ લૅબ</h2>
+            <p class="text-slate-300 max-w-2xl mx-auto text-sm sm:text-base font-medium">
+                બિંદુ, રેખાખંડ, કિરણ, સરળકોણ, લઘુકોણ, અને ગુરુકોણની આકર્ષક આકૃતિઓ, ઘડિયાળ એંગલ કેલ્ક્યુલેટર, પાનાવાર પ્રશ્નોત્તરી સોલ્યુશન્સ અને ૪૦ ગુણની મિની-ટેસ્ટ પેપર.
+            </p>
+        </div>
+    </header>
+
+    <!-- Navigation Tabs (Mobile Scrollable) -->
+    <div class="bg-white border-b border-slate-200 sticky top-[81px] z-40 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex overflow-x-auto py-2 space-x-2 no-scrollbar scroll-smooth">
+                <button onclick="switchTab('explanation')" id="tab-explanation" class="tab-btn active shrink-0 px-5 py-4 text-sm font-bold border-b-2 border-transparent hover:text-indigo-600 hover:border-indigo-300 transition-all flex items-center gap-2 rounded-t-xl">
+                    <i class="fa-solid fa-shapes text-indigo-600"></i> ૧. પ્રકરણ સમજૂતી અને વિઝ્યુલાઇઝર
+                </button>
+                <button onclick="switchTab('textbook')" id="tab-textbook" class="tab-btn shrink-0 px-5 py-4 text-sm font-bold border-b-2 border-transparent hover:text-indigo-600 hover:border-indigo-300 transition-all flex items-center gap-2 rounded-t-xl">
+                    <i class="fa-solid fa-file-signature text-pink-600"></i> ૨. પાઠ્યપુસ્તક સોલ્યુશન (પાના ૧-૧૨)
+                </button>
+                <button onclick="switchTab('test')" id="tab-test" class="tab-btn shrink-0 px-5 py-4 text-sm font-bold border-b-2 border-transparent hover:text-indigo-600 hover:border-indigo-300 transition-all flex items-center gap-2 rounded-t-xl">
+                    <i class="fa-solid fa-trophy text-amber-500"></i> ૩. ૪૦ ગુણની મોસ્ટ આઇએમપી ટેસ્ટ
+                </button>
+                <button onclick="switchTab('links')" id="tab-links" class="tab-btn shrink-0 px-5 py-4 text-sm font-bold border-b-2 border-transparent hover:text-indigo-600 hover:border-indigo-300 transition-all flex items-center gap-2 rounded-t-xl">
+                    <i class="fa-solid fa-link text-emerald-500"></i> ૪. ઉપયોગી કનેક્ટ લિંક્સ
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content Workspace -->
+    <main class="flex-grow max-w-6xl w-full mx-auto px-4 py-8">
+
+        <!-- ==================== TAB 1: EXPLANATION AND LIVE GEOMETRY LAB ==================== -->
+        <section id="content-explanation" class="tab-content space-y-8">
+            
+            <!-- Watermark 1 of Section 1 -->
+            <div class="flex justify-between items-center bg-indigo-50 border border-indigo-100 p-3 rounded-xl">
+                <span class="text-xs font-bold text-indigo-700 uppercase tracking-widest">Arunogyan ડિજિટલ મટીરીયલ ૨૦૨૬</span>
+                <span class="text-xs font-semibold text-indigo-600">બ્રાન્ડ: Arunogyan</span>
+            </div>
+
+            <!-- Conceptual Illustrated Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Card 1: Point -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-4 relative overflow-hidden hover:shadow-md transition">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-indigo-500/5 rounded-full -mr-8 -mt-8"></div>
+                    <div class="flex items-center justify-between">
+                        <span class="bg-indigo-100 text-indigo-700 px-3 py-1 rounded-md text-xs font-bold">૧. બિંદુ (Point)</span>
+                        <span class="text-[10px] font-bold text-slate-300">Arunogyan</span>
+                    </div>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        પેન્સિલની તીક્ષ્ણ ટોચ કે સોય વડે કાગળ પર કરાતું સૂક્ષ્મ ટપકું બિંદુનો ખ્યાલ આપે છે. બિંદુ માત્ર ચોક્કસ સ્થાન દર્શાવે છે. તેને લંબાઈ, પહોળાઈ કે ઊંચાઈ હોતી નથી. તેને કેપિટલ મૂળાક્ષરો (A, P, T) વડે દર્શાવાય છે.
+                    </p>
+                </div>
+
+                <!-- Card 2: Line Segment -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-4 relative overflow-hidden hover:shadow-md transition">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-pink-500/5 rounded-full -mr-8 -mt-8"></div>
+                    <div class="flex items-center justify-between">
+                        <span class="bg-pink-100 text-pink-700 px-3 py-1 rounded-md text-xs font-bold">૨. રેખાખંડ (Line Segment)</span>
+                        <span class="text-[10px] font-bold text-slate-300">Arunogyan</span>
+                    </div>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        બે બિંદુઓ વચ્ચેનો સૌથી ટૂંકો સીધો પથ રેખાખંડ છે. તેને ૨ (બે) અંત્યબિંદુઓ હોય છે અને તેની લંબાઈ ચોક્કસ અને માપી શકાય તેવી હોય છે. તેને સંકેતમાં ¯AB વડે દર્શાવાય છે.
+                    </p>
+                </div>
+
+                <!-- Card 3: Line -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-4 relative overflow-hidden hover:shadow-md transition">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-emerald-500/5 rounded-full -mr-8 -mt-8"></div>
+                    <div class="flex items-center justify-between">
+                        <span class="bg-emerald-100 text-emerald-700 px-3 py-1 rounded-md text-xs font-bold">૩. રેખા (Line)</span>
+                        <span class="text-[10px] font-bold text-slate-300">Arunogyan</span>
+                    </div>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        જ્યારે રેખાખંડને બંને બાજુએ અનંત સુધી (બંને દિશામાં બાણના ચિહ્ન વડે) લંબાવવામાં આવે, ત્યારે રેખા બને છે. તેને કોઈ પણ અંત્યબિંદુ હોતું નથી. તેને સંકેતમાં ↔AB અથવા નાના અક્ષર m, l વડે દર્શાવાય છે.
+                    </p>
+                </div>
+
+                <!-- Card 4: Ray -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-4 relative overflow-hidden hover:shadow-md transition">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-amber-500/5 rounded-full -mr-8 -mt-8"></div>
+                    <div class="flex items-center justify-between">
+                        <span class="bg-amber-100 text-amber-700 px-3 py-1 rounded-md text-xs font-bold">૪. કિરણ (Ray)</span>
+                        <span class="text-[10px] font-bold text-slate-300">Arunogyan</span>
+                    </div>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        કિરણ એ રેખાનો એક ચોક્કસ ભાગ છે જે એક પ્રારંભિક બિંદુથી (ઉદ્ભવ સ્થાન) શરૂ થાય છે અને બીજી તરફ અનંત સુધી જાય છે. ઉદા. દીવાદાંડી કે સૂર્યમાંથી નીકળતા કિરણો. તેને સંકેતમાં →AP વડે દર્શાવાય છે.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Super Dynamic Neon Geometry Laboratory -->
+            <div class="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm space-y-6">
+                <div class="border-b border-slate-100 pb-4 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+                    <div>
+                        <h3 class="text-xl font-bold text-slate-900 flex items-center gap-2">
+                            <i class="fa-solid fa-shapes text-indigo-600"></i> ૧.૨ ફરતો ભુજ એંગલ વિઝ્યુલાઇઝર લેબ
+                        </h3>
+                        <p class="text-xs text-slate-500">સ્લાઇડરને ખસેડીને જુદા જુદા લઘુકોણ, કાટકોણ અને ગુરુકોણ લાઈવ કેનવાસ પર જુઓ</p>
+                    </div>
+                    <span class="text-xs font-bold text-indigo-600">મટીરીયલ સોર્સ: Arunogyan</span>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                    <!-- Controller Panel -->
+                    <div class="lg:col-span-4 space-y-5 bg-gradient-to-b from-slate-50 to-indigo-50/30 p-6 rounded-2xl border border-slate-100">
+                        <div class="space-y-2">
+                            <div class="flex justify-between items-center">
+                                <label class="text-xs font-black text-slate-700 uppercase tracking-wider">ખૂણો સેટ કરો (0° to 360°)</label>
+                                <span id="angleValueText" class="bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-extrabold px-3 py-1 rounded-full text-xs">45°</span>
+                            </div>
+                            <input type="range" id="angleRange" min="0" max="360" value="45" oninput="updateAngleSlider(this.value)" class="w-full accent-indigo-600 h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer">
+                            <div class="flex justify-between text-[10px] text-slate-400 font-extrabold px-1">
+                                <span>0°</span><span>90° (L કાટકોણ)</span><span>180°</span><span>360°</span>
+                            </div>
+                        </div>
+
+                        <!-- Status Dashboard Badge -->
+                        <div class="bg-slate-900 text-white p-5 rounded-2xl space-y-4">
+                            <div class="flex justify-between items-center border-b border-slate-800 pb-3">
+                                <span class="text-xs text-slate-400 uppercase font-bold tracking-wider">ખૂણાનું વર્ગીકરણ:</span>
+                                <span id="angleTypeBadge" class="bg-emerald-500 text-white px-3 py-1 rounded-lg text-xs font-black uppercase shadow-lg shadow-emerald-900/20">લઘુકોણ</span>
+                            </div>
+                            <div class="space-y-1.5 text-xs">
+                                <h4 class="font-bold text-indigo-400 uppercase tracking-widest text-[10px]">વ્યાખ્યા અને લક્ષણ:</h4>
+                                <p id="angleTypeDesc" class="text-slate-300 leading-relaxed">જે ખૂણાનું માપ 0° થી વધુ અને 90° થી ઓછું હોય તેને લઘુકોણ કહેવાય છે.</p>
+                            </div>
+                        </div>
+                        <span class="text-[10px] text-slate-400 text-center block">સંકલન બાય - Arunogyan</span>
+                    </div>
+
+                    <!-- SVG Geometry Preview Engine -->
+                    <div class="lg:col-span-8 flex flex-col justify-center items-center bg-slate-950 border border-slate-950 rounded-3xl p-6 min-h-[300px] relative shadow-inner">
+                        <div class="absolute top-3 left-3 bg-slate-800 text-indigo-400 px-3 py-1 rounded-md text-[10px] font-bold tracking-widest uppercase">લાઇવ ભૂમિતિ પ્રયોગશાળા</div>
+                        <div class="absolute top-3 right-3 text-[10px] text-slate-500 font-bold">Arunogyan</div>
+                        <svg id="svgGeometryLab" class="w-full max-w-[340px] h-[260px] drop-shadow-[0_0_15px_rgba(99,102,241,0.2)]" viewBox="0 0 340 260">
+                            <!-- Dynamically Drawn on runtime -->
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Clock Angle Calculator -->
+            <div class="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm space-y-6">
+                <div class="border-b border-slate-100 pb-4 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+                    <div>
+                        <h3 class="text-xl font-bold text-slate-900 flex items-center gap-2">
+                            <i class="fa-solid fa-clock text-indigo-600"></i> ૧.૩ લાઈવ ઘડિયાળના કાંટા વચ્ચેનો ખૂણો
+                        </h3>
+                        <p class="text-xs text-slate-500">ગમે તે કલાક પસંદ કરો અને ઘડિયાળના કાંટા વચ્ચે બનતો ખૂણો ઓટોમેટિક જુઓ</p>
+                    </div>
+                    <span class="watermark-subtle text-indigo-500 font-bold">Arunogyan</span>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center max-w-4xl mx-auto">
+                    <!-- SVG Clock Face -->
+                    <div class="flex justify-center bg-slate-50 p-6 rounded-2xl border border-slate-100">
+                        <svg id="clockSvg" class="w-48 h-48 drop-shadow-md" viewBox="0 0 200 200">
+                            <!-- Rendered Dynamically -->
+                        </svg>
+                    </div>
+
+                    <!-- Clock Interactive Input -->
+                    <div class="space-y-4">
+                        <div class="space-y-2">
+                            <label class="block text-xs font-black text-slate-700 uppercase tracking-wider">કલાક (Hours) પસંદ કરો:</label>
+                            <input type="range" id="clockHourInput" min="1" max="12" value="3" oninput="updateClockAngle(this.value)" class="w-full accent-indigo-600">
+                            <div class="flex justify-between text-[10px] text-slate-400 font-extrabold px-1">
+                                <span>1</span><span>3</span><span>6</span><span>9</span><span>12</span>
+                            </div>
+                        </div>
+
+                        <div class="p-5 bg-slate-900 text-white rounded-xl space-y-1 text-xs">
+                            <p class="opacity-80">પસંદ કરેલ સમય: <span id="clockTimeVal" class="font-bold text-white text-sm">3:00 વાગ્યે</span></p>
+                            <p class="opacity-80">બંને કાંટા વચ્ચેનો ખૂણો: <span id="clockAngleVal" class="font-extrabold text-indigo-300 text-sm">90° (કાટકોણ)</span></p>
+                        </div>
+                        <span class="text-[10px] text-slate-400 block text-right">બનાવનાર ક્રેડિટ - Arunogyan</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Deep Illustrated Concept Blocks -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-4 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-indigo-500/5 rounded-full -mr-8 -mt-8"></div>
+                    <div class="flex items-center gap-2">
+                        <span class="w-2.5 h-6 bg-indigo-600 rounded-full"></span>
+                        <h4 class="font-bold text-lg text-slate-900">સરળકોણ (Straight Angle)</h4>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        જ્યારે ખૂણાની બે ભુજાઓ વિરુદ્ધ દિશામાં સીધી રેખા બનાવે છે ત્યારે તેને સરળકોણ કહેવાય છે. તેનું ચોક્કસ માપ <strong>૧૮૦ અંશ (180°)</strong> હોય છે. તે બરાબર અડધા આંટા સમાન છે.
+                    </p>
+                    <div class="pt-2 flex justify-between items-center text-[10px] text-slate-400 font-semibold uppercase">
+                        <span>Measure: 180°</span>
+                        <span>Arunogyan</span>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-4 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-pink-500/5 rounded-full -mr-8 -mt-8"></div>
+                    <div class="flex items-center gap-2">
+                        <span class="w-2.5 h-6 bg-pink-600 rounded-full"></span>
+                        <h4 class="font-bold text-lg text-slate-900">કાટકોણ (Right Angle)</h4>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        જ્યારે બે ભુજાઓ પરસ્પર લંબ હોય છે અને અંગ્રેજી અક્ષર 'L' જેવી ભાત રચે છે ત્યારે કાટકોણ બને છે. કાટકોણનું માપ બરાબર <strong>૯૦ અંશ (90°)</strong> હોય છે. તે સરળકોણનો અડધો ભાગ છે.
+                    </p>
+                    <div class="pt-2 flex justify-between items-center text-[10px] text-slate-400 font-semibold uppercase">
+                        <span>Measure: 90°</span>
+                        <span>Arunogyan</span>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- ==================== TAB 2: TEXTBOOK PAGE-BY-PAGE SOLUTIONS ==================== -->
+        <section id="content-textbook" class="tab-content space-y-8 hidden">
+            
+            <!-- Watermark 1 of Section 2 -->
+            <div class="flex justify-between items-center bg-indigo-50 border border-indigo-100 p-3 rounded-xl">
+                <span class="text-xs font-bold text-indigo-700 uppercase tracking-widest">Arunogyan ધોરણ-૬ ગણિત ગાઈડ સોલ્યુશન</span>
+                <span class="text-xs font-semibold text-indigo-600">Arunogyan હોસ્ટ</span>
+            </div>
+
+            <!-- Page 15 Solutions -->
+            <div class="bg-white rounded-3xl border border-slate-200 shadow-sm overflow-hidden">
+                <div class="bg-slate-50 px-6 py-4 border-b border-slate-100 flex justify-between items-center">
+                    <h4 class="font-bold text-slate-900 text-sm flex items-center gap-2">
+                        <span class="bg-indigo-600 text-white text-[10px] px-2.5 py-1 rounded-md">પાના નંબર ૧૫</span> વિચારો અને શોધો ના જવાબો
+                    </h4>
+                    <span class="watermark-subtle text-slate-400">Arunogyan</span>
+                </div>
+                <div class="p-6 space-y-6">
+                    <div class="space-y-2 p-4 bg-slate-50 rounded-xl border border-slate-100 text-xs sm:text-sm">
+                        <h5 class="font-bold text-indigo-700">૧. રિહાને કાગળના એક ટુકડા પર એક બિંદુ દર્શાવ્યું. આ બિંદુમાંથી પસાર થતી કેટલી રેખાઓ તે દોરી શકે છે?</h5>
+                        <p class="text-slate-600 pl-4 border-l-2 border-slate-300">
+                            <strong>જવાબ:</strong> કાગળ પર રહેલા કોઈ એક જ બિંદુમાંથી <strong>અસંખ્ય (અનંત) રેખાઓ</strong> પસાર થઈ શકે છે. રિહાન એક બિંદુમાંથી પસાર થતી ગમે તેટલી દિશાઓમાં ગમે તેટલી રેખાઓ દોરી શકે છે.
+                        </p>
+                    </div>
+                    <div class="space-y-2 p-4 bg-slate-50 rounded-xl border border-slate-100 text-xs sm:text-sm">
+                        <h5 class="font-bold text-indigo-700">૨. શીતલે કાગળના એક ટુકડા પર બે બિંદુઓ દર્શાવ્યાં. તે આ બંને બિંદુઓમાંથી પસાર થતી કેટલી જુદી જુદી રેખાઓ દોરી શકે છે?</h5>
+                        <p class="text-slate-600 pl-4 border-l-2 border-slate-300">
+                            <strong>જવાબ:</strong> બે ભિન્ન બિંદુઓમાંથી પસાર થતી <strong>માત્ર એક અને માત્ર એક જ (અનન્ય) રેખા</strong> દોરી શકાય છે. તેથી શીતલ માત્ર ૧ જ રેખા દોરી શકશે.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page 16 Solutions -->
+            <div class="bg-white rounded-3xl border border-slate-200 shadow-sm overflow-hidden">
+                <div class="bg-slate-50 px-6 py-4 border-b border-slate-100 flex justify-between items-center">
+                    <h4 class="font-bold text-slate-900 text-sm flex items-center gap-2">
+                        <span class="bg-indigo-600 text-white text-[10px] px-2.5 py-1 rounded-md">પાના નંબર ૧૬</span> રેખાખંડો અને કિરણોની આકૃતિ સમજૂતી
+                    </h4>
+                    <span class="watermark-subtle text-slate-400">Arunogyan</span>
+                </div>
+                <div class="p-6 space-y-6 text-xs sm:text-sm text-slate-600">
+                    <div class="space-y-2">
+                        <h5 class="font-bold text-indigo-700">પ્રશ્ન ૨. આકૃતિ ૨.૪ ના સંદર્ભે બિંદુઓની વિશેષતાઓ ચર્ચા કરો:</h5>
+                        <p class="pl-4 border-l-2 border-slate-200"><strong>ઉત્તર:</strong> આકૃતિમાં બિંદુઓ L, M, P, Q, R આપેલ છે. <br>
+                        - ફક્ત એક જ રેખાખંડ પર રહેલાં બિંદુઓ: <strong>L અને R</strong> છે. <br>
+                        - બે રેખાખંડો પર રહેલાં બિંદુઓ: <strong>M, P અને Q</strong> છે (વચ્ચે કનેક્ટ થતા હોવાથી).</p>
+                    </div>
+                    <div class="space-y-2">
+                        <h5 class="font-bold text-indigo-700">પ્રશ્ન ૩. આકૃતિ ૨.૫ માં દર્શાવેલાં કિરણોનાં નામ આપો. શું T આ દરેક કિરણનું ઉદ્ભવ બિંદુ છે?</h5>
+                        <p class="pl-4 border-l-2 border-slate-200"><strong>ઉત્તર:</strong> હા, આકૃતિ ૨.૫ માં દર્શાવેલાં કિરણો <strong>કિરણ TA અને કિરણ TB</strong> છે. આ બંને કિરણોનું સામાન્ય ઉદ્ભવ બિંદુ <strong>T</strong> છે.</p>
+                    </div>
+                    <div class="space-y-2">
+                        <h5 class="font-bold text-indigo-700">પ્રશ્ન ૬. (a) શું તમે કિરણ OA ને OB તરીકે પણ નામ આપી શકો છો? શા માટે? (b) શું આપણે કિરણ OA ને AO તરીકે લખી શકીએ?</h5>
+                        <p class="pl-4 border-l-2 border-slate-200"><strong>ઉત્તર:</strong> <br>
+                        (a) <strong>હા</strong>, કિરણ OA અને કિરણ OB એક જ રેખા પર આવેલાં છે અને તેમનું ઉદ્ભવ બિંદુ O સમાન છે, તેથી તેને સમાન કહી શકાય. <br>
+                        (b) <strong>ના</strong>, કિરણને દર્શાવતી વખતે હંમેશાં તેનું પ્રારંભિક બિંદુ પહેલા લખાય છે. તેથી OA અને AO સમાન કિરણો નથી.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page 20 Solutions -->
+            <div class="bg-white rounded-3xl border border-slate-200 shadow-sm overflow-hidden">
+                <div class="bg-slate-50 px-6 py-4 border-b border-slate-100 flex justify-between items-center">
+                    <h4 class="font-bold text-slate-900 text-sm flex items-center gap-2">
+                        <span class="bg-indigo-600 text-white text-[10px] px-2.5 py-1 rounded-md">પાના નંબર ૨૦</span> વિચારો અને શોધો (ખૂણાની સમજ)
+                    </h4>
+                    <span class="watermark-subtle text-slate-400">Arunogyan</span>
+                </div>
+                <div class="p-6 space-y-6 text-xs sm:text-sm text-slate-600">
+                    <div class="space-y-2">
+                        <h5 class="font-bold text-indigo-700">પ્રશ્ન ૩. ∠APC ને ∠P તરીકે કેમ દર્શાવી શકાય નહીં તે સમજાવો.</h5>
+                        <p class="pl-4 border-l-2 border-slate-200"><strong>ઉત્તર:</strong> કારણ કે બિંદુ P એ એક કરતાં વધુ કિરણોનું સામાન્ય શિરોબિંદુ છે. જો માત્ર ∠P કહીએ તો તે સ્પષ્ટ નથી કે તે ∠APB, ∠BPC, કે ∠APC માંમાંથી કયા ખૂણાની વાત છે. તેથી ત્રિ-અક્ષરીય નામ ∠APC વાપરવું જ ઉત્તમ છે.</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- ==================== TAB 3: 40-MARK COMPLETE PRACTICE TEST ==================== -->
+        <section id="content-test" class="tab-content space-y-8 hidden">
+            
+            <!-- Watermark 1 of Section 3 -->
+            <div class="flex justify-between items-center bg-indigo-50 border border-indigo-100 p-3 rounded-xl">
+                <span class="text-xs font-bold text-indigo-700 uppercase tracking-widest">Arunogyan ઇન્ટરેક્ટિવ ક્વિઝ મૂલ્યાંકન</span>
+                <span class="text-xs font-semibold text-indigo-600">Arunogyan હોસ્ટ</span>
+            </div>
+
+            <!-- Scorecard Banner -->
+            <div class="bg-gradient-to-r from-slate-950 via-indigo-950 to-purple-950 text-white p-6 rounded-2xl border border-indigo-900 shadow-lg flex flex-col md:flex-row justify-between items-center gap-6">
+                <div class="space-y-2 text-center md:text-left">
+                    <h3 class="text-xl font-bold">ઓનલાઇન ક્વિઝ મૂલ્યાંકન (પ્રકરણ ૨)</h3>
+                    <p class="text-slate-400 text-xs sm:text-sm">વિભાગ-A ની ક્વિઝ સબમિટ કરો અને તમારો લાઈવ સ્કોર તુરંત જુઓ</p>
+                </div>
+                <div class="flex items-center gap-4">
+                    <div class="text-center bg-slate-900 px-5 py-3 rounded-xl border border-slate-800">
+                        <span class="block text-[10px] uppercase font-bold text-slate-400 tracking-wider">તમારો સ્કોર</span>
+                        <span id="quizScore" class="text-2xl font-black text-indigo-400">0 / 10</span>
+                    </div>
+                    <button onclick="submitQuiz()" class="px-6 py-3 bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-500 hover:to-purple-500 transition text-white font-bold rounded-xl text-sm shadow-lg shadow-indigo-950/40">
+                        ટેસ્ટ સબમિટ કરો
+                    </button>
+                </div>
+            </div>
+
+            <!-- SECTION A: MCQs (10 Questions) -->
+            <div class="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm space-y-6">
+                <div class="border-b border-slate-100 pb-4 flex justify-between items-center">
+                    <h4 class="font-extrabold text-slate-900 text-lg flex items-center gap-2">
+                        <span class="bg-indigo-600 text-white text-xs px-2.5 py-1 rounded-md">વિભાગ - A</span> ૧૦ બહુવિકલ્પ પ્રશ્નો [૧૦ ગુણ]
+                    </h4>
+                    <span class="watermark-subtle text-slate-400">Arunogyan</span>
+                </div>
+
+                <div class="space-y-6" id="mcq-section">
+                    <!-- MCQ 1 -->
+                    <div class="space-y-3 mcq-card" data-correct="C">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">૧. પેન્સિલની અણીદાર ટોચ વડે કાગળ પર ટપકું કરવાથી શું મળે છે?</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pl-2">
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq1" value="A" class="accent-indigo-600"> (A) રેખા
+                            </label>
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq1" value="B" class="accent-indigo-600"> (B) કિરણ
+                            </label>
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq1" value="C" class="accent-indigo-600"> (C) બિંદુ
+                            </label>
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq1" value="D" class="accent-indigo-600"> (D) ખૂણો
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- MCQ 2 -->
+                    <div class="space-y-3 mcq-card" data-correct="B">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">૨. બે બિંદુઓ વચ્ચેના સૌથી ટૂંકા સીધા માર્ગને શું કહેવામાં આવે છે?</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pl-2">
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq2" value="A" class="accent-indigo-600"> (A) કિરણ
+                            </label>
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq2" value="B" class="accent-indigo-600"> (B) રેખાખંડ
+                            </label>
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq2" value="C" class="accent-indigo-600"> (C) રેખા
+                            </label>
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq2" value="D" class="accent-indigo-600"> (D) દ્વિભાજક
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- MCQ 3 -->
+                    <div class="space-y-3 mcq-card" data-correct="A">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">૩. જે ખૂણાનું માપ બરાબર ૧૮૦ અંશ હોય તે ખૂણાને શું કહે છે?</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pl-2">
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq3" value="A" class="accent-indigo-600"> (A) સરળકોણ
+                            </label>
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq3" value="B" class="accent-indigo-600"> (B) કાટકોણ
+                            </label>
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq3" value="C" class="accent-indigo-600"> (C) ગુરુકોણ
+                            </label>
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq3" value="D" class="accent-indigo-600"> (D) વિપરીતકોણ
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- MCQ 4 -->
+                    <div class="space-y-3 mcq-card" data-correct="D">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">૪. જે ખૂણાનું માપ ૧૮૦° થી વધુ અને ૩૬૦° થી ઓછું હોય તેને શું કહે છે?</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pl-2">
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq4" value="A" class="accent-indigo-600"> (A) લઘુકોણ
+                            </label>
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq4" value="B" class="accent-indigo-600"> (B) સરળકોણ
+                            </label>
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq4" value="C" class="accent-indigo-600"> (C) કાટકોણ
+                            </label>
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq4" value="D" class="accent-indigo-600"> (D) વિપરીતકોણ (પ્રતિબિંબકોણ)
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- MCQ 5 -->
+                    <div class="space-y-3 mcq-card" data-correct="C">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">૫. કાટખૂણે મળતી બે રેખાઓને એકબીજાને કેવી રેખાઓ કહેવાય?</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pl-2">
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq5" value="A" class="accent-indigo-600"> (A) સમાંતર રેખાઓ
+                            </label>
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq5" value="B" class="accent-indigo-600"> (B) સમરેખ રેખાઓ
+                            </label>
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq5" value="C" class="accent-indigo-600"> (C) લંબ રેખાઓ
+                            </label>
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq5" value="D" class="accent-indigo-600"> (D) કિરણો
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- MCQ 6 -->
+                    <div class="space-y-3 mcq-card" data-correct="B">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">૬. ઘડિયાળમાં બપોરે ૨ વાગ્યે બંને કાંટા વચ્ચે કેટલા અંશનો ખૂણો બને છે?</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pl-2">
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq6" value="A" class="accent-indigo-600"> (A) ૩૦ અંશ
+                            </label>
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq6" value="B" class="accent-indigo-600"> (B) ૬૦ અંશ
+                            </label>
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq6" value="C" class="accent-indigo-600"> (C) ૯૦ અંશ
+                            </label>
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq6" value="D" class="accent-indigo-600"> (D) ૧૨૦ અંશ
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- MCQ 7 -->
+                    <div class="space-y-3 mcq-card" data-correct="C">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">૭. અશોક ચક્રમાં પાસપાસેના બે આરાઓ (Spokes) વચ્ચેનો ખૂણો કેટલા અંશનો હોય છે?</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pl-2">
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq7" value="A" class="accent-indigo-600"> (A) ૧૦ અંશ
+                            </label>
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq7" value="B" class="accent-indigo-600"> (B) ૧૨ અંશ
+                            </label>
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq7" value="C" class="accent-indigo-600"> (C) ૧૫ અંશ
+                            </label>
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq7" value="D" class="accent-indigo-600"> (D) ૩૦ અંશ
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- MCQ 8 -->
+                    <div class="space-y-3 mcq-card" data-correct="B">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">૮. આપેલ ખૂણાને બે સરખા ભાગમાં વહેંચતી રેખા કે કિરણને શું કહે છે?</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pl-2">
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq8" value="A" class="accent-indigo-600"> (A) કોણમાપક
+                            </label>
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq8" value="B" class="accent-indigo-600"> (B) ખૂણાનો દ્વિભાજક
+                            </label>
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq8" value="C" class="accent-indigo-600"> (C) રેખાખંડ
+                            </label>
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq8" value="D" class="accent-indigo-600"> (D) સમઘન
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- MCQ 9 -->
+                    <div class="space-y-3 mcq-card" data-correct="A">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">૯. ત્રિકોણના ત્રણેય અંદરના ખૂણાઓનો સરવાળો કેટલો થાય છે?</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pl-2">
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq9" value="A" class="accent-indigo-600"> (A) ૧૮૦ અંશ
+                            </label>
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq9" value="B" class="accent-indigo-600"> (B) ૯૦ અંશ
+                            </label>
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq9" value="C" class="accent-indigo-600"> (C) ૩૬૦ અંશ
+                            </label>
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq9" value="D" class="accent-indigo-600"> (D) ૨૭૦ અંશ
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- MCQ 10 -->
+                    <div class="space-y-3 mcq-card" data-correct="D">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">૧૦. કોણમાપક વર્તુળાકાર હોય તો તેના કેન્દ્ર પરનો ખૂણો કેટલા ભાગમાં વહેંચાયેલો હોય છે?</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pl-2">
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq10" value="A" class="accent-indigo-600"> (A) ૯૦
+                            </label>
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq10" value="B" class="accent-indigo-600"> (B) ૧૮૦
+                            </label>
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq10" value="C" class="accent-indigo-600"> (C) ૨૭૦
+                            </label>
+                            <label class="flex items-center gap-2.5 p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition text-xs">
+                                <input type="radio" name="mcq10" value="D" class="accent-indigo-600"> (D) ૩૬૦
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SECTION B: ONE-MARK QUESTIONS (10 Qs) -->
+            <div class="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm space-y-6">
+                <div class="border-b border-slate-100 pb-4 flex justify-between items-center">
+                    <h4 class="font-extrabold text-slate-900 text-lg flex items-center gap-2">
+                        <span class="bg-indigo-600 text-white text-xs px-2.5 py-1 rounded-md">વિભાગ - B</span> ૧૦ ટૂંકા પ્રશ્નો [૧૦ ગુણ]
+                    </h4>
+                    <span class="watermark-subtle text-slate-400">Arunogyan</span>
+                </div>
+
+                <div class="space-y-4">
+                    <div class="p-4 bg-slate-50 rounded-xl border border-slate-100 space-y-2">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">પ્રશ્ન ૧૧. બિંદુને લંબાઈ, પહોળાઈ કે ઊંચાઈ હોય છે?</p>
+                        <p class="text-xs text-indigo-600 font-semibold cursor-pointer" onclick="toggleAnswer('ans11')"><i class="fa-solid fa-eye"></i> જવાબ જુઓ</p>
+                        <p id="ans11" class="hidden text-sm text-slate-600 font-medium pl-3 border-l-2 border-indigo-500"><strong>જવાબ:</strong> ના, બિંદુને લંબાઈ, પહોળાઈ કે ઊંચાઈ હોતી નથી, તે માત્ર ચોક્કસ સ્થાન દર્શાવે છે.</p>
+                    </div>
+
+                    <div class="p-4 bg-slate-50 rounded-xl border border-slate-100 space-y-2">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">પ્રશ્ન ૧૨. રેખાખંડને કેટલા અંત્યબિંદુઓ (end points) હોય છે?</p>
+                        <p class="text-xs text-indigo-600 font-semibold cursor-pointer" onclick="toggleAnswer('ans12')"><i class="fa-solid fa-eye"></i> જવાબ જુઓ</p>
+                        <p id="ans12" class="hidden text-sm text-slate-600 font-medium pl-3 border-l-2 border-indigo-500"><strong>જવાબ:</strong> રેખાખંડને ૨ (બે) અંત્યબિંદુઓ હોય છે.</p>
+                    </div>
+
+                    <div class="p-4 bg-slate-50 rounded-xl border border-slate-100 space-y-2">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">પ્રશ્ન ૧૩. રેખાખંડ AB ને સંકેતમાં કઈ રીતે દર્શાવાય છે?</p>
+                        <p class="text-xs text-indigo-600 font-semibold cursor-pointer" onclick="toggleAnswer('ans13')"><i class="fa-solid fa-eye"></i> જવાબ જુઓ</p>
+                        <p id="ans13" class="hidden text-sm text-slate-600 font-medium pl-3 border-l-2 border-indigo-500"><strong>જવાબ:</strong> રેખાખંડ AB ને સંકેતમાં ¯AB અથવા ¯BA દ્વારા દર્શાવવામાં આવે છે.</p>
+                    </div>
+
+                    <div class="p-4 bg-slate-50 rounded-xl border border-slate-100 space-y-2">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">પ્રશ્ન ૧૪. કિરણ એ રેખાનો ભાગ છે કે નહીં?</p>
+                        <p class="text-xs text-indigo-600 font-semibold cursor-pointer" onclick="toggleAnswer('ans14')"><i class="fa-solid fa-eye"></i> જવાબ જુઓ</p>
+                        <p id="ans14" class="hidden text-sm text-slate-600 font-medium pl-3 border-l-2 border-indigo-500"><strong>જવાબ:</strong> હા, કિરણ એ રેખાનો જ એક ભાગ છે.</p>
+                    </div>
+
+                    <div class="p-4 bg-slate-50 rounded-xl border border-slate-100 space-y-2">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">પ્રશ્ન ૧૫. કિરણ AB ને સંકેતમાં કઈ રીતે લખાય છે?</p>
+                        <p class="text-xs text-indigo-600 font-semibold cursor-pointer" onclick="toggleAnswer('ans15')"><i class="fa-solid fa-eye"></i> જવાબ જુઓ</p>
+                        <p id="ans15" class="hidden text-sm text-slate-600 font-medium pl-3 border-l-2 border-indigo-500"><strong>જવાબ:</strong> કિરણ AB ને સંકેતમાં →AB તરીકે દર્શાવાય છે.</p>
+                    </div>
+
+                    <div class="p-4 bg-slate-50 rounded-xl border border-slate-100 space-y-2">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">પ્રશ્ન ૧૬. કાટકોણ અને સરળકોણમાંથી કયો ખૂણો મોટો છે?</p>
+                        <p class="text-xs text-indigo-600 font-semibold cursor-pointer" onclick="toggleAnswer('ans16')"><i class="fa-solid fa-eye"></i> જવાબ જુઓ</p>
+                        <p id="ans16" class="hidden text-sm text-slate-600 font-medium pl-3 border-l-2 border-indigo-500"><strong>જવાબ:</strong> સરળકોણ (૧૮૦°) એ કાટકોણ (૯૦°) કરતાં મોટો હોય છે.</p>
+                    </div>
+
+                    <div class="p-4 bg-slate-50 rounded-xl border border-slate-100 space-y-2">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">પ્રશ્ન ૧૭. ઘડિયાળમાં ૩ વાગ્યે બંને કાંટા વચ્ચે કયો ખૂણો બને છે?</p>
+                        <p class="text-xs text-indigo-600 font-semibold cursor-pointer" onclick="toggleAnswer('ans17')"><i class="fa-solid fa-eye"></i> જવાબ જુઓ</p>
+                        <p id="ans17" class="hidden text-sm text-slate-600 font-medium pl-3 border-l-2 border-indigo-500"><strong>જવાબ:</strong> કાટકોણ (૯૦ અંશનો ખૂણો).</p>
+                    </div>
+
+                    <div class="p-4 bg-slate-50 rounded-xl border border-slate-100 space-y-2">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">પ્રશ્ન ૧૮. લઘુકોણનું માપ કેટલા અંશથી કેટલા અંશ વચ્ચેનું હોય છે?</p>
+                        <p class="text-xs text-indigo-600 font-semibold cursor-pointer" onclick="toggleAnswer('ans18')"><i class="fa-solid fa-eye"></i> જવાબ જુઓ</p>
+                        <p id="ans18" class="hidden text-sm text-slate-600 font-medium pl-3 border-l-2 border-indigo-500"><strong>જવાબ:</strong> 0° થી વધુ અને 90° થી ઓછું.</p>
+                    </div>
+
+                    <div class="p-4 bg-slate-50 rounded-xl border border-slate-100 space-y-2">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">પ્રશ્ન ૧૯. ૧૩૫ અંશના ખૂણાને કયા પ્રકારના ખૂણામાં વર્ગીકૃત કરશો?</p>
+                        <p class="text-xs text-indigo-600 font-semibold cursor-pointer" onclick="toggleAnswer('ans19')"><i class="fa-solid fa-eye"></i> જવાબ જુઓ</p>
+                        <p id="ans19" class="hidden text-sm text-slate-600 font-medium pl-3 border-l-2 border-indigo-500"><strong>જવાબ:</strong> ગુરુકોણ (કારણ કે તેનું માપ 90° અને 180° ની વચ્ચે છે).</p>
+                    </div>
+
+                    <div class="p-4 bg-slate-50 rounded-xl border border-slate-100 space-y-2">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">પ્રશ્ન ૨૦. બે બિંદુઓમાંથી કેટલી અનન્ય રેખાઓ દોરી શકાય?</p>
+                        <p class="text-xs text-indigo-600 font-semibold cursor-pointer" onclick="toggleAnswer('ans20')"><i class="fa-solid fa-eye"></i> જવાબ જુઓ</p>
+                        <p id="ans20" class="hidden text-sm text-slate-600 font-medium pl-3 border-l-2 border-indigo-500"><strong>જવાબ:</strong> બે બિંદુઓમાંથી માત્ર એક જ (૧) અનન્ય રેખા દોરી શકાય.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SECTION C: TWO-MARK QUESTIONS (10 Qs) -->
+            <div class="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm space-y-6">
+                <div class="border-b border-slate-100 pb-4 flex justify-between items-center">
+                    <h4 class="font-extrabold text-slate-900 text-lg flex items-center gap-2">
+                        <span class="bg-indigo-600 text-white text-xs px-2.5 py-1 rounded-md">વિભાગ - C</span> ૧૦ લઘુપ્રશ્નો / દાખલા [૨૦ ગુણ]
+                    </h4>
+                    <span class="watermark-subtle text-slate-400">Arunogyan</span>
+                </div>
+
+                <div class="space-y-4">
+                    <!-- Q21 -->
+                    <div class="p-4 bg-slate-50 rounded-xl border border-slate-100 space-y-2">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">પ્રશ્ન ૨૧. કિરણ OA (→OA) અને કિરણ AO (→AO) બંને સમાન છે કે જુદા જુદા? કારણ આપો.</p>
+                        <p class="text-xs text-indigo-600 font-semibold cursor-pointer" onclick="toggleAnswer('ans21')"><i class="fa-solid fa-calculator mr-1"></i> ગણતરી અને ઉકેલ જુઓ</p>
+                        <div id="ans21" class="hidden text-sm text-slate-600 pl-4 border-l-2 border-indigo-500 space-y-1">
+                            <p><strong>જવાબ:</strong> બંને કિરણો <strong>જુદા જુદા છે</strong>.</p>
+                            <p><strong>કારણ:</strong> કિરણ OA નું પ્રારંભિક બિંદુ O છે અને તે A તરફ અનંત સુધી જાય છે, જ્યારે કિરણ AO નું પ્રારંભિક બિંદુ A છે અને તે O તરફ અનંત સુધી જાય છે. પ્રારંભિક બિંદુઓ અને દિશાઓ અલગ હોવાથી બંને સમાન નથી.</p>
+                        </div>
+                    </div>
+
+                    <!-- Q22 -->
+                    <div class="p-4 bg-slate-50 rounded-xl border border-slate-100 space-y-2">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">પ્રશ્ન ૨૨. કોણમાપક પર શા માટે અંકો ડાબેથી જમણે અને જમણેથી ડાબે એમ બંને તરફ વધતા ક્રમમાં લખેલા હોય છે?</p>
+                        <p class="text-xs text-indigo-600 font-semibold cursor-pointer" onclick="toggleAnswer('ans22')"><i class="fa-solid fa-calculator mr-1"></i> ગણતરી and ઉકેલ જુઓ</p>
+                        <div id="ans22" class="hidden text-sm text-slate-600 pl-4 border-l-2 border-indigo-500 space-y-1">
+                            <p><strong>જવાબ:</strong> કારણ કે ખૂણાઓ બંને દિશામાંથી રચાતા હોઈ શકે છે. જો ખૂણાની ભુજા જમણી બાજુએ (0° પર) હોય તો અંદરના સ્કેલનો ઉપયોગ કરીને ડાબી બાજુએ માપી શકાય. જો ભુજા ડાબી બાજુએ હોય તો બહારના સ્કેલનો ઉપયોગ કરી શકાય.</p>
+                        </div>
+                    </div>
+
+                    <!-- Q23 -->
+                    <div class="p-4 bg-slate-50 rounded-xl border border-slate-100 space-y-2">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">પ્રશ્ન ૨૩. જો કોઈ બે રેખાઓ એકબીજાને છેદતી હોય અને તેમની વચ્ચે બનતો ખૂણો ૯૦ અંશનો હોય, તો તે રેખાઓને શું કહેવાય? આકૃતિની કલ્પના કરો.</p>
+                        <p class="text-xs text-indigo-600 font-semibold cursor-pointer" onclick="toggleAnswer('ans23')"><i class="fa-solid fa-calculator mr-1"></i> ગણતરી અને ઉકેલ જુઓ</p>
+                        <div id="ans23" class="hidden text-sm text-slate-600 pl-4 border-l-2 border-indigo-500 space-y-1">
+                            <p><strong>જવાબ:</strong> તેને <strong>લંબ રેખાઓ (Perpendicular Lines)</strong> કહેવામાં આવે છે.</p>
+                            <p><strong>સમજૂતી:</strong> જ્યારે બે રેખાઓ એકબીજાને 90° ના કાટખૂણે છેદે, ત્યારે તે ચાર કાટખૂણા બનાવે છે. સંકેતમાં તેને l ⊥ m વડે દર્શાવાય છે.</p>
+                        </div>
+                    </div>
+
+                    <!-- Q24 -->
+                    <div class="p-4 bg-slate-50 rounded-xl border border-slate-100 space-y-2">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">પ્રશ્ન ૨૪. વિદ્યા એક ખૂણાને કોણમાપક વડે માપે છે અને તેનું માપ ૪૦ અંશ આવે છે. આ ખૂણાના બમણા, ત્રણ ગણા અને ચાર ગણાના માપ કયા પ્રકારના ખૂણા બનશે?</p>
+                        <p class="text-xs text-indigo-600 font-semibold cursor-pointer" onclick="toggleAnswer('ans24')"><i class="fa-solid fa-calculator mr-1"></i> ગણતરી અને ઉકેલ જુઓ</p>
+                        <div id="ans24" class="hidden text-sm text-slate-600 pl-4 border-l-2 border-indigo-500 space-y-1">
+                            <p><strong>ગણતરી:</strong> મૂળ ખૂણો = 40° (લઘુકોણ)</p>
+                            <p>- બમણું માપ: 40° × 2 = <strong>80° (લઘુકોણ)</strong></p>
+                            <p>- ત્રણ ગણું માપ: 40° × 3 = <strong>120° (ગુરુકોણ)</strong></p>
+                            <p>- ચાર ગણું માપ: 40° × 4 = <strong>160° (ગુરુકોણ)</strong></p>
+                        </div>
+                    </div>
+
+                    <!-- Q25 -->
+                    <div class="p-4 bg-slate-50 rounded-xl border border-slate-100 space-y-2">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">પ્રશ્ન ૨૫. કોણમાપકને આધારે, અર્ધવર્તુળને અડધું વાળવાથી બનતા ચતુર્થાંશ (quarter) વર્તુળના ખૂણાનું માપ કેટલા અંશ થાય?</p>
+                        <p class="text-xs text-indigo-600 font-semibold cursor-pointer" onclick="toggleAnswer('ans25')"><i class="fa-solid fa-calculator mr-1"></i> ગણતરી અને ઉકેલ જુઓ</p>
+                        <div id="ans25" class="hidden text-sm text-slate-600 pl-4 border-l-2 border-indigo-500 space-y-1">
+                            <p><strong>ગણતરી:</strong> આખું વર્તુળ = 360°</p>
+                            <p>અર્ધવર્તુળ = 180°</p>
+                            <p>ચતુર્થાંશ (પા ભાગ) વર્તુળ = 180° × 1/2 = <strong>90° (કાટકોણ)</strong>.</p>
+                        </div>
+                    </div>
+
+                    <!-- Q26 -->
+                    <div class="p-4 bg-slate-50 rounded-xl border border-slate-100 space-y-2">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">પ્રશ્ન ૨૬. ઘડિયાળમાં સાંજે ૪ વાગ્યે બંને કાંટા વચ્ચે બનતો ખૂણો કયા પ્રકારનો છે અને તેનું માપ કેટલું હશે?</p>
+                        <p class="text-xs text-indigo-600 font-semibold cursor-pointer" onclick="toggleAnswer('ans26')"><i class="fa-solid fa-calculator mr-1"></i> ગણતરી અને ઉકેલ જુઓ</p>
+                        <div id="ans26" class="hidden text-sm text-slate-600 pl-4 border-l-2 border-indigo-500 space-y-1">
+                            <p><strong>ગણતરી:</strong> ઘડિયાળમાં દરેક ૧ કલાકના ગાળામાં ૩૦ અંશનો ખૂણો બને છે.</p>
+                            <p>૪ વાગ્યે તફાવત = ૪ કલાક. તેથી, ૪ × ૩૦° = <strong>૧૨૦ અંશ (120°)</strong>.</p>
+                            <p>૧૨૦° એ ૯૦° થી મોટો અને ૧૮૦° થી નાનો હોવાથી તે <strong>ગુરુકોણ</strong> પ્રકારનો ખૂણો છે.</p>
+                        </div>
+                    </div>
+
+                    <!-- Q27 -->
+                    <div class="p-4 bg-slate-50 rounded-xl border border-slate-100 space-y-2">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">પ્રશ્ન ૨૭. વર્ગખંડની બારીના પાસપાસેના બે સરહદી ધારના લાકડાઓ વચ્ચે કયા પ્રકારનો ખૂણો બને છે? તેનું માપ લખો.</p>
+                        <p class="text-xs text-indigo-600 font-semibold cursor-pointer" onclick="toggleAnswer('ans27')"><i class="fa-solid fa-calculator mr-1"></i> ગણતરી અને ઉકેલ જુઓ</p>
+                        <div id="ans27" class="hidden text-sm text-slate-600 pl-4 border-l-2 border-indigo-500 space-y-1">
+                            <p><strong>જવાબ:</strong> તેમની વચ્ચે <strong>કાટકોણ (૯૦ અંશનો)</strong> ખૂણો બને છે.</p>
+                            <p><strong>સમજૂતી:</strong> બારીઓની ફ્રેમ સામાન્ય રીતે લંબચોરસ આકારની હોવાથી, ખૂણાઓ લંબ રેખાઓ રચે છે જે હંમેશાં 90° ના હોય છે.</p>
+                        </div>
+                    </div>
+
+                    <!-- Q28 -->
+                    <div class="p-4 bg-slate-50 rounded-xl border border-slate-100 space-y-2">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">પ્રશ્ન ૨૮. એક ખૂણાનું માપ ૨૨ો અંશ છે, તો તેને કયા ખૂણાના પ્રકારમાં વર્ગીકૃત કરશો? શા માટે?</p>
+                        <p class="text-xs text-indigo-600 font-semibold cursor-pointer" onclick="toggleAnswer('ans28')"><i class="fa-solid fa-calculator mr-1"></i> ગણતરી અને ઉકેલ જુઓ</p>
+                        <div id="ans28" class="hidden text-sm text-slate-600 pl-4 border-l-2 border-indigo-500 space-y-1">
+                            <p><strong>જવાબ:</strong> તે <strong>વિપરીતકોણ (પ્રતિબિંબકોણ - Reflex Angle)</strong> છે.</p>
+                            <p><strong>શા માટે:</strong> કારણ કે તેનું માપ ૧૮૦ અંશ કરતાં વધુ અને ૩૬૦ અંશ કરતાં ઓછું છે.</p>
+                        </div>
+                    </div>
+
+                    <!-- Q29 -->
+                    <div class="p-4 bg-slate-50 rounded-xl border border-slate-100 space-y-2">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">પ્રશ્ન ૨૯. એક પૂંઠાના કાગળ પર ત્રિકોણ દોરી તેના ત્રણેય ખૂણા માપતાં તેનો સરવાળો કેટલો થશે? શું તે હંમેશાં સમાન રહેશે?</p>
+                        <p class="text-xs text-indigo-600 font-semibold cursor-pointer" onclick="toggleAnswer('ans29')"><i class="fa-solid fa-calculator mr-1"></i> ગણતરી અને ઉકેલ જુઓ</p>
+                        <div id="ans29" class="hidden text-sm text-slate-600 pl-4 border-l-2 border-indigo-500 space-y-1">
+                            <p><strong>જવાબ:</strong> ત્રિકોણના ત્રણેય ખૂણાઓનો સરવાળો હંમેશાં <strong>૧૮૦ અંશ (180°)</strong> થશે. હા, કોઈપણ આકાર કે કદના ત્રિકોણ માટે અંદરના ખૂણાઓનો સરવાળો હંમેશાં ૧૮૦ અંશ જ રહે છે.</p>
+                        </div>
+                    </div>
+
+                    <!-- Q30 -->
+                    <div class="p-4 bg-slate-50 rounded-xl border border-slate-100 space-y-2">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">પ્રશ્ન ૩૦. આપેલા ખૂણાના દ્વિભાજક (Angle Bisector) નું કાર્ય ઉદાહરણ સાથે સમજાવો.</p>
+                        <p class="text-xs text-indigo-600 font-semibold cursor-pointer" onclick="toggleAnswer('ans30')"><i class="fa-solid fa-calculator mr-1"></i> ગણતરી અને ઉકેલ જુઓ</p>
+                        <div id="ans30" class="hidden text-sm text-slate-600 pl-4 border-l-2 border-indigo-500 space-y-1">
+                            <p><strong>જવાબ:</strong> ખૂણાનો દ્વિભાજક આપેલા ખૂણાને બરાબર <strong>બે સમાન ભાગોમાં વહેંચે છે</strong>.</p>
+                            <p><strong>ઉદાહરણ:</strong> જો કોઈ ખૂણાનું માપ ૧૦૦ અંશ હોય, તો તેનો દ્વિભાજક દોરવાથી આપણને ૫૦-૫૦ અંશના બે સમાન માપના ખૂણા મળશે.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SECTION D: THREE-MARK QUESTIONS (10 Qs) -->
+            <div class="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm space-y-6">
+                <div class="border-b border-slate-100 pb-4 flex justify-between items-center">
+                    <h4 class="font-extrabold text-slate-900 text-lg flex items-center gap-2">
+                        <span class="bg-indigo-600 text-white text-xs px-2.5 py-1 rounded-md">વિભાગ - D</span> ૧૦ દીર્ઘ પ્રશ્નો / વિસ્તૃત દાખલા [૩૦ ગુણ]
+                    </h4>
+                    <span class="watermark-subtle text-slate-400">Arunogyan</span>
+                </div>
+
+                <div class="space-y-4">
+                    <!-- Q31 -->
+                    <div class="p-5 bg-indigo-50/50 rounded-xl border border-indigo-100 space-y-3">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">પ્રશ્ન ૩૧. બિંદુ, રેખાખંડ, રેખા અને કિરણ વચ્ચેનો મૂળભૂત તફાવત કોષ્ટક દ્વારા સ્પષ્ટ કરો.</p>
+                        <p class="text-xs text-indigo-600 font-semibold cursor-pointer" onclick="toggleAnswer('ans31')"><i class="fa-solid fa-brain mr-1"></i> વિગતવાર રીત અને ગણતરી</p>
+                        <div id="ans31" class="hidden text-sm text-slate-600 pl-4 border-l-2 border-indigo-500 space-y-2 text-xs sm:text-sm">
+                            <div class="overflow-x-auto">
+                                <table class="w-full text-left border-collapse border border-slate-200">
+                                    <thead>
+                                        <tr class="bg-slate-100">
+                                            <th class="p-2 border">મહત્વના લક્ષણો</th>
+                                            <th class="p-2 border">બિંદુ</th>
+                                            <th class="p-2 border">રેખાખંડ</th>
+                                            <th class="p-2 border">રેખા</th>
+                                            <th class="p-2 border">કિરણ</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td class="p-2 border font-bold">અંત્યબિંદુઓ</td>
+                                            <td class="p-2 border">૦ (શૂન્ય)</td>
+                                            <td class="p-2 border">૨ (બે)</td>
+                                            <td class="p-2 border">૦ (શૂન્ય)</td>
+                                            <td class="p-2 border">૧ (પ્રારંભિક)</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="p-2 border font-bold">લંબાઈ માપન</td>
+                                            <td class="p-2 border">નથી</td>
+                                            <td class="p-2 border">હા (ચોક્કસ)</td>
+                                            <td class="p-2 border">ના (અનંત)</td>
+                                            <td class="p-2 border">ના (અનંત)</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Q32 -->
+                    <div class="p-5 bg-indigo-50/50 rounded-xl border border-indigo-100 space-y-3">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">પ્રશ્ન ૩૨. એક સરળકોણ ∠REB ના બે ભાગ ∠SET અને ∠TER બને છે. જો ∠TER = ૮૦ અંશ અને ES એ લંબ કિરણ હોય, તો ∠BET અને ∠SET નું માપ વિગતવાર ગણતરી સાથે મેળવો.</p>
+                        <p class="text-xs text-indigo-600 font-semibold cursor-pointer" onclick="toggleAnswer('ans32')"><i class="fa-solid fa-brain mr-1"></i> વિગતવાર રીત અને ગણતરી</p>
+                        <div id="ans32" class="hidden text-sm text-slate-600 pl-4 border-l-2 border-indigo-500 space-y-2">
+                            <p><strong>ગણતરી:</strong></p>
+                            <p>૧. ∠REB એ સરળકોણ હોવાથી તેનું કુલ માપ = ૧૮૦ અંશ થાય.</p>
+                            <p>૨. ∠BET અને ∠TER રૈખિક જોડ જેવા સરળકોણ પરના ખૂણા છે. <br>
+                            ∠BET = ૧૮૦° - ∠TER <br>
+                            ∠BET = ૧૮૦° - ૮૦° = <strong>૧૦૦ અંશ (100°)</strong>.</p>
+                            <p>૩. હવે, ES એ ER ને લંબ હોવાથી: ∠SER = ૯૦° (કાટકોણ). <br>
+                            ∠SET = ∠SER - ∠TER <br>
+                            ∠SET = ૯૦° - ૮૦° = <strong>૧૦ અંશ (10°)</strong>.</p>
+                        </div>
+                    </div>
+
+                    <!-- Q33 -->
+                    <div class="p-5 bg-indigo-50/50 rounded-xl border border-indigo-100 space-y-3">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">પ્રશ્ન ૩૩. ઇતિહાસની દૃષ્ટિએ ગણિતશાસ્ત્રીઓએ વર્તુળના ૩૬૦ સમાન અંશ ભાગ જ શા માટે પસંદ કર્યા અને ચાલુ રાખ્યા? તે પાઠ્યપુસ્તકના આધારે સમજાવો.</p>
+                        <p class="text-xs text-indigo-600 font-semibold cursor-pointer" onclick="toggleAnswer('ans33')"><i class="fa-solid fa-brain mr-1"></i> વિગતવાર રીત અને ગણતરી</p>
+                        <div id="ans33" class="hidden text-sm text-slate-600 pl-4 border-l-2 border-indigo-500 space-y-2">
+                            <p>૧. <strong>પ્રાચીન કેલેન્ડર્સ:</strong> જૂના ભારતીય, ફારસી અને ઇજિપ્તીયન કેલેન્ડર્સ વર્ષના ૩૬૦ દિવસો પર આધારિત હતા.</p>
+                            <p>૨. <strong>બેબીલોનિયન ગણિત:</strong> તેઓ ૬૦ ના ગુણકમાં ગણતરીની સિસ્ટમ વાપરતા હતા.</p>
+                            <p>૩. <strong>ગણિતીક અનુકૂળતા (Divisibility):</strong> ૩૬૦ એ એવી સૌથી નાની સંખ્યા છે જે ૭ સિવાય ૧ થી ૧૦ સુધીની તમામ આખી સંખ્યાઓ વડે નિઃશેષ ભાગી શકાય છે. આના કારણે વર્તુળના સમાન અડધા, ત્રીજા, ચોથા કે પાંચમા ભાગ કરવાથી પણ આખો અંક જ મળે છે.</p>
+                        </div>
+                    </div>
+
+                    <!-- Q34 -->
+                    <div class="p-5 bg-indigo-50/50 rounded-xl border border-indigo-100 space-y-3">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">પ્રશ્ન ૩4. કાગળની મદદથી તમારું પોતાનું કોણમાપક બનાવવાની પદ્ધતિ (પગલાવાર) લખો.</p>
+                        <p class="text-xs text-indigo-600 font-semibold cursor-pointer" onclick="toggleAnswer('ans34')"><i class="fa-solid fa-brain mr-1"></i> વિગતવાર રીત અને ગણતરી</p>
+                        <div id="ans34" class="hidden text-sm text-slate-600 pl-4 border-l-2 border-indigo-500 space-y-2">
+                            <p>૧. એક કાગળ પર યોગ્ય ટ્રીજ્યાવાળું વર્તુળ દોરો અને તેને કાપી લો.</p>
+                            <p>૨. આ વર્તુળને બરાબર વચ્ચેથી વાળીને અર્ધવર્તુળ મેળવો. આ ગડીની જમણી બાજુએ 0° અને ડાબી બાજુએ 180° લખો.</p>
+                            <p>૩. આ અર્ધવર્તુળને ફરીથી અડધું વાળો (ચતુર્થાંશ). આનાથી ઉપર બનેલી ગડી પર 90° લખો.</p>
+                            <p>૪. તેને હજી એકવાર અડધું વાળતાં આપણને 45° અને 135° ની ગડીઓ મળશે.</p>
+                            <p>૫. આ જ રીતે દ્વિભાજન (bisecting) પદ્ધતિ દ્વારા આપણે 22.5° જેવી નાની ગડીઓ પણ મેળવી શકીએ.</p>
+                        </div>
+                    </div>
+
+                    <!-- Q35 -->
+                    <div class="p-5 bg-indigo-50/50 rounded-xl border border-indigo-100 space-y-3">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">પ્રશ્ન ૩૫. કોયડો (Challenge Puzzle): હું એક લઘુકોણ છું. જો તમે મારા માપને ૨, ૩, કે ૪ વડે ગુણો છો, તો પણ તમને એક લઘુકોણ મળે છે. પણ ૫ વડે ગુણતાં તે ગુરુકોણ બની જાય છે, તો મારા માપની શક્યતાઓ શોધો.</p>
+                        <p class="text-xs text-indigo-600 font-semibold cursor-pointer" onclick="toggleAnswer('ans35')"><i class="fa-solid fa-brain mr-1"></i> વિગતવાર રીત અને ગણતરી</p>
+                        <div id="ans35" class="hidden text-sm text-slate-600 pl-4 border-l-2 border-indigo-500 space-y-2">
+                            <p>ધારો કે તે લઘુકોણનું માપ x અંશ છે.</p>
+                            <p>૧. શરત ૧: ચાર ગણું કરવા છતાં લઘુકોણ રહે છે. <br>
+                            4x &lt; 90°  x &lt; 22.5°</p>
+                            <p>૨. શરત ૨: પાંચ ગણું કરતાં ગુરુકોણ (&gt;90°) બને છે. <br>
+                            5x &gt; 90°  x &gt; 18°</p>
+                            <p><strong>જવાબ:</strong> તે લઘુકોણનું માપ <strong>૧૮.૫ અંશ થી ૨૨.૪ અંશની વચ્ચે</strong> હોઈ શકે (જેમ કે ૧૯°, ૨૦°, ૨૧°, કે ૨૨°).</p>
+                        </div>
+                    </div>
+
+                    <!-- Q36 -->
+                    <div class="p-5 bg-indigo-50/50 rounded-xl border border-indigo-100 space-y-3">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">પ્રશ્ન ૩૬. આકૃતિ ૨.૨૩ માં રહેલા તમામ કિરણો અને બિંદુઓનો અભ્યાસ કરી તેનાથી રચાતા કોઈપણ ૬ ખૂણાઓની યાદી બનાવો.</p>
+                        <p class="text-xs text-indigo-600 font-semibold cursor-pointer" onclick="toggleAnswer('ans36')"><i class="fa-solid fa-brain mr-1"></i> વિગતવાર રીત અને ગણતરી</p>
+                        <div id="ans36" class="hidden text-sm text-slate-600 pl-4 border-l-2 border-indigo-500 space-y-2">
+                            <p>આકૃતિ ૨.૨૩ માં રચાતા વિવિધ ખૂણાઓ નીચે મુજબ છે:</p>
+                            <p>૧. <strong>∠CAB</strong> (બિંદુ A પર રચાતો ખૂણો)</p>
+                            <p>૨. <strong>∠APL</strong> (રેખાખંડ AP અને PL વચ્ચેનો ખૂણો)</p>
+                            <p>૩. <strong>∠ARS</strong> (બિંદુ R પર રચાતો લઘુકોણ)</p>
+                            <p>૪. <strong>∠RSL</strong> (બિંદુ S પર રચાતો ખૂણો)</p>
+                            <p>૫. <strong>∠PLS</strong> (રેખા l અને m છેદે છે તે બિંદુ L પર)</p>
+                            <p>૬. <strong>∠ACD</strong> (બિંદુ C પર રચાતો ગુરુકોણ)</p>
+                        </div>
+                    </div>
+
+                    <!-- Q37 -->
+                    <div class="p-5 bg-indigo-50/50 rounded-xl border border-indigo-100 space-y-3">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">પ્રશ્ન ૩૭. વાસ્તવિક જીવનની કોઈપણ ૩ પરિસ્થિતિઓ વર્ણવો જ્યાં પરિભ્રમણ (Rotation) દ્વારા ખૂણા રચાય છે.</p>
+                        <p class="text-xs text-indigo-600 font-semibold cursor-pointer" onclick="toggleAnswer('ans37')"><i class="fa-solid fa-brain mr-1"></i> વિગતવાર રીત અને ગણતરી</p>
+                        <div id="ans37" class="hidden text-sm text-slate-600 pl-4 border-l-2 border-indigo-500 space-y-2">
+                            <p>૧. <strong>બારણું ખોલતી વખતે:</strong> જ્યારે દરવાજો ખોલવામાં આવે છે, ત્યારે તેના મિજાગરા પર શિરોબિંદુ રાખીને દરવાજાની ધાર ખૂણો બનાવે છે.</p>
+                            <p>૨. <strong>પરિકર (Rounder):</strong> વર્તુળ દોરવા માટે જ્યારે પરિકરના બે પાંખિયાં ખોલવામાં આવે ત્યારે તેના શિરોબિંદુ આગળ અલગ-અલગ માપના ખૂણા બને છે.</p>
+                            <p>૩. <strong>કાતરની બ્લેડ્સ:</strong> કાગળ કાપતી વખતે કાતરના બે પાંખિયાં વચ્ચે પરિભ્રમણને કારણે ખૂણો બને છે.</p>
+                        </div>
+                    </div>
+
+                    <!-- Q38 -->
+                    <div class="p-5 bg-indigo-50/50 rounded-xl border border-indigo-100 space-y-3">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">પ્રશ્ન ૩૮. અશોક ચક્રના ૨૪ આરા છે. તો (a) પાસપાસેના બે આરા વચ્ચેનો ખૂણો શોધો. (b) કોઈપણ ૪ આરા વટાવતા કેટલા અંશનો ખૂણો બને?</p>
+                        <p class="text-xs text-indigo-600 font-semibold cursor-pointer" onclick="toggleAnswer('ans38')"><i class="fa-solid fa-brain mr-1"></i> વિગતવાર રીત અને ગણતરી</p>
+                        <div id="ans38" class="hidden text-sm text-slate-600 pl-4 border-l-2 border-indigo-500 space-y-2">
+                            <p>આખા વર્તુળનું કુલ માપ = ૩૬૦ અંશ.</p>
+                            <p>(a) ૨ આરા વચ્ચેનો ખૂણો = ૩૬૦° ÷ ૨૪ = <strong>૧૫ અંશ (15°)</strong>.</p>
+                            <p>(b) ૪ આરા વટાવતાં (એટલે કે ૪ ગણો ગાળો) બનતો ખૂણો = ૪ × ૧૫° = <strong>૬૦ અંશ (60°)</strong>.</p>
+                        </div>
+                    </div>
+
+                    <!-- Q39 -->
+                    <div class="p-5 bg-indigo-50/50 rounded-xl border border-indigo-100 space-y-3">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">પ્રશ્ન ૩૯. કોણમાપકનો ઉપયોગ કરી ૩૦ અંશનો ખૂણો ∠TIN કેવી રીતે દોરશો? તેના તમામ પગલાં વિગતવાર લખો.</p>
+                        <p class="text-xs text-indigo-600 font-semibold cursor-pointer" onclick="toggleAnswer('ans39')"><i class="fa-solid fa-brain mr-1"></i> વિગતવાર રીત અને ગણતરી</p>
+                        <div id="ans39" class="hidden text-sm text-slate-600 pl-4 border-l-2 border-indigo-500 space-y-2">
+                            <p>૧. <strong>પગલું ૧:</strong> ફૂટપટ્ટીની મદદથી એક આડી રેખા કે કિરણ IN દોરો, જ્યાં I એ પ્રારંભિક શિરોબિંદુ હશે.</p>
+                            <p>૨. <strong>પગલું ૨:</strong> કોણમાપકનું કેન્દ્રબિંદુ I પર ગોઠવો અને તેની શૂન્ય રેખાને કિરણ IN સાથે એકરૂપ કરો.</p>
+                            <p>૩. <strong>પગલું ૩:</strong> જમણી બાજુના 0° થી શરૂ કરીને 10°, 20°, 30° સુધી ગણીને ત્યાં પેન્સિલથી બિંદુ T ચિહ્નિત કરો.</p>
+                            <p>૪. <strong>પગલું ૪:</strong> કોણમાપક હટાવીને સ્કેલથી I અને T ને જોડતું કિરણ IT દોરો. આમ, ∠TIN = 30° તૈયાર થશે.</p>
+                        </div>
+                    </div>
+
+                    <!-- Q40 -->
+                    <div class="p-5 bg-indigo-50/50 rounded-xl border border-indigo-100 space-y-3">
+                        <p class="font-bold text-slate-800 text-xs sm:text-sm">પ્રશ્ન ૪૦. કાગળ પર લઘુકોણ, કાટકોણ, ગુરુકોણ અને સરળકોણની કાચી આકૃતિઓ દોરી દરેકના માપની મર્યાદા લખો.</p>
+                        <p class="text-xs text-indigo-600 font-semibold cursor-pointer" onclick="toggleAnswer('ans40')"><i class="fa-solid fa-brain mr-1"></i> વિગતવાર રીત અને ગણતરી</p>
+                        <div id="ans40" class="hidden text-sm text-slate-600 pl-4 border-l-2 border-indigo-500 space-y-2">
+                            <p>૧. <strong>લઘુકોણ:</strong> માપ 0° થી વધુ અને 90° થી ઓછું.</p>
+                            <p>૨. <strong>કાટકોણ:</strong> માપ બરાબર 90° (L આકાર).</p>
+                            <p>૩. <strong>ગુરુકોણ:</strong> માપ 90° થી વધુ અને 180° થી ઓછું.</p>
+                            <p>૪. <strong>સરળકોણ:</strong> માપ બરાબર 180° (સીધી રેખા).</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- ==================== TAB 4: RESOURCES & LINKS ==================== -->
+        <section id="content-links" class="tab-content space-y-8 hidden">
+            
+            <!-- Watermark 1 of Section 4 -->
+            <div class="flex justify-between items-center bg-indigo-50 border border-indigo-100 p-3 rounded-xl">
+                <span class="text-xs font-bold text-indigo-700 uppercase tracking-widest">Arunogyan સોશિયલ મીડિયા કનેક્ટ હબ</span>
+                <span class="text-xs font-semibold text-indigo-600">Arunogyan</span>
+            </div>
+
+            <!-- Resource Center Card -->
+            <div class="bg-white p-6 sm:p-8 rounded-3xl border border-slate-200 shadow-sm space-y-8">
+                <div class="border-b border-slate-100 pb-4 text-center">
+                    <h3 class="text-2xl font-black text-slate-900">ડીજીટલ લર્નિંગ રિસોર્સ કનેક્ટ</h3>
+                    <p class="text-sm text-slate-500 mt-1">અમારા શૈક્ષણિક બ્લોગ અને વોટ્સએપ ચેનલ સાથે જોડાઈને હંમેશા અદ્યતન રહો</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+                    <!-- WhatsApp Link Card -->
+                    <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200 text-center space-y-4 flex flex-col justify-between items-center">
+                        <div class="bg-emerald-100 text-emerald-600 p-4 rounded-full text-2xl w-16 h-16 flex items-center justify-center shadow-inner">
+                            <i class="fa-brands fa-whatsapp animate-pulse"></i>
+                        </div>
+                        <div class="space-y-1">
+                            <h4 class="font-bold text-slate-900 text-base">Arunogyan WhatsApp ગ્રૂપ</h4>
+                            <p class="text-xs text-slate-500">ગણિતના લાઈવ સોલ્યુશન્સ અને અન્ય વિષયોના ઉત્તમ અપડેટ્સ મેળવો</p>
+                        </div>
+                        <div class="w-full">
+                            <a href="https://chat.whatsapp.com/KNwEcT49Q6I1r5dKxM6J3n" target="_blank" class="w-full block py-3 bg-gradient-to-r from-emerald-500 to-teal-600 hover:opacity-95 transition text-white font-bold rounded-xl text-xs shadow-md">વોટ્સએપ ગ્રૂપમાં જોડાઓ</a>
+                            <span class="watermark-subtle block mt-2 text-center text-[10px] text-slate-400">Arunogyan</span>
+                        </div>
+                    </div>
+
+                    <!-- Official Blog Box -->
+                    <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200 text-center space-y-4 flex flex-col justify-between items-center">
+                        <div class="bg-indigo-100 text-indigo-600 p-4 rounded-full text-2xl w-16 h-16 flex items-center justify-center shadow-inner">
+                            <i class="fa-solid fa-globe animate-pulse"></i>
+                        </div>
+                        <div class="space-y-1">
+                            <h4 class="font-bold text-slate-900 text-base">Arunogyan બ્લોગર પોર્ટલ</h4>
+                            <p class="text-xs text-slate-500">તમામ વિષયોના પ્રોફેશનલ અને નવી પોસ્ટના શૈક્ષણિક મટેરીયલ્સ જુઓ</p>
+                        </div>
+                        <div class="w-full">
+                            <a href="https://www.blogger.com/blog/posts/7874056882573718914" target="_blank" class="w-full block py-3 bg-gradient-to-r from-indigo-600 to-purple-600 hover:opacity-95 transition text-white font-bold rounded-xl text-xs shadow-md">બ્લોગની મુલાકાત લો</a>
+                            <span class="watermark-subtle block mt-2 text-center text-[10px] text-slate-400">Arunogyan</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Footer Credit Block -->
+                <div class="pt-8 border-t border-slate-100 flex flex-col sm:flex-row justify-between items-center gap-4 text-center sm:text-left bg-indigo-950 p-6 rounded-2xl text-white relative">
+                    <div class="space-y-1">
+                        <p class="text-xs uppercase font-extrabold tracking-widest text-indigo-400">બનાવનાર અને ક્રેડિટ વિગત</p>
+                        <h4 class="text-lg font-black tracking-tight text-white uppercase">MATERIAL created by - RITESH SARAIYA</h4>
+                        <p class="text-xs text-slate-400">ધોરણ - ૬ ગણિત નવીનતમ શૈક્ષણિક ટેકનોલોજી પ્રોજેક્ટ ૨૦૨૬</p>
+                    </div>
+                    <span class="watermark-subtle text-indigo-300">Arunogyan</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Global Footer -->
+    <footer class="bg-slate-900 border-t border-slate-800 text-slate-400 py-6 text-center text-xs shrink-0">
+        <div class="max-w-6xl mx-auto px-4 space-y-2">
+            <p>© ૨૦૨૬ શૈક્ષણિક પોર્ટલ. તમામ હક્કો અબાધિત છે.</p>
+            <p class="text-[10px] text-indigo-500 uppercase tracking-widest font-black">MATERIAL created by - RITESH SARAIYA</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript logics -->
+    <script>
+        // Tab switching controller
+        function switchTab(tabId) {
+            document.querySelectorAll('.tab-content').forEach(content => {
+                content.classList.add('hidden');
+            });
+            document.getElementById('content-' + tabId).classList.remove('hidden');
+
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            document.getElementById('tab-' + tabId).classList.add('active');
+
+            window.scrollTo({ top: 120, behavior: 'smooth' });
+        }
+
+        // Answer reveal toggle
+        function toggleAnswer(answerId) {
+            const el = document.getElementById(answerId);
+            if (el.classList.contains('hidden')) {
+                el.classList.remove('hidden');
+            } else {
+                el.classList.add('hidden');
+            }
+        }
+
+        // Slide visualizer updater
+        function updateAngleSlider(val) {
+            document.getElementById('angleValueText').innerText = val + "°";
+            renderGeometryLab(parseFloat(val));
+        }
+
+        // SVG rendering function
+        function renderGeometryLab(degree) {
+            const canvas = document.getElementById('svgGeometryLab');
+            canvas.innerHTML = ''; // Reset SVG canvas
+
+            const cx = 170;
+            const cy = 150;
+            const radius = 100;
+
+            // Translucent grey Protractor background
+            const protractorBg = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+            protractorBg.setAttribute('d', `M ${cx - radius} ${cy} A ${radius} ${radius} 0 0 1 ${cx + radius} ${cy} Z`);
+            protractorBg.setAttribute('fill', 'rgba(255, 255, 255, 0.05)');
+            protractorBg.setAttribute('stroke', '#475569');
+            protractorBg.setAttribute('stroke-width', '1.5');
+            canvas.appendChild(protractorBg);
+
+            // Center Point O
+            const centerNode = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+            centerNode.setAttribute('cx', cx);
+            centerNode.setAttribute('cy', cy);
+            centerNode.setAttribute('r', '6');
+            centerNode.setAttribute('fill', '#f43f5e');
+            canvas.appendChild(centerNode);
+
+            // Base Arm (0 Degree line)
+            const armBase = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+            armBase.setAttribute('x1', cx);
+            armBase.setAttribute('y1', cy);
+            armBase.setAttribute('x2', cx + radius + 20);
+            armBase.setAttribute('y2', cy);
+            armBase.setAttribute('stroke', '#94a3b8');
+            armBase.setAttribute('stroke-width', '3');
+            canvas.appendChild(armBase);
+
+            // Rotating Arm coordinates
+            const rad = (degree * Math.PI) / 180;
+            const rx = cx + (radius + 20) * Math.cos(-rad);
+            const ry = cy + (radius + 20) * Math.sin(-rad);
+
+            // Rotating Arm Line
+            const armRotate = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+            armRotate.setAttribute('x1', cx);
+            armRotate.setAttribute('y1', cy);
+            armRotate.setAttribute('x2', rx);
+            armRotate.setAttribute('y2', ry);
+            armRotate.setAttribute('stroke', '#6366f1');
+            armRotate.setAttribute('stroke-width', '4');
+            canvas.appendChild(armRotate);
+
+            // Small dynamic angle indicator arc
+            if (degree > 0) {
+                const arcRadius = 25;
+                const startX = cx + arcRadius;
+                const startY = cy;
+                const endX = cx + arcRadius * Math.cos(-rad);
+                const endY = cy + arcRadius * Math.sin(-rad);
+                const largeArcFlag = degree > 180 ? 1 : 0;
+
+                const pathArc = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+                pathArc.setAttribute('d', `M ${startX} ${startY} A ${arcRadius} ${arcRadius} 0 ${largeArcFlag} 0 ${endX} ${endY}`);
+                pathArc.setAttribute('fill', 'none');
+                pathArc.setAttribute('stroke', '#ec4899');
+                pathArc.setAttribute('stroke-width', '2');
+                canvas.appendChild(pathArc);
+            }
+
+            // Label O text
+            const labelO = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+            labelO.setAttribute('x', cx - 15);
+            labelO.setAttribute('y', cy + 18);
+            labelO.setAttribute('fill', '#ffffff');
+            labelO.setAttribute('font-size', '12');
+            labelO.setAttribute('font-weight', 'bold');
+            labelO.textContent = "O";
+            canvas.appendChild(labelO);
+
+            // Angle status badge calculations
+            let angleType = '';
+            let defText = '';
+            let badgeBg = '';
+
+            if (degree === 0) {
+                angleType = 'શૂન્ય કોણ';
+                defText = 'બંને ભુજ સમાન સીધી રેખામાં એકરૂપ હોવાથી ખૂણાનું માપ 0° બને છે.';
+                badgeBg = 'bg-slate-500';
+            } else if (degree < 90) {
+                angleType = 'લઘુકોણ (Acute)';
+                defText = 'જે ખૂણાનું માપ 0° થી વધુ અને 90° થી ઓછું હોય તેને લઘુકોણ કહેવાય છે. જેમ કે ૩૦°, ૪૫°, ૬૦°.';
+                badgeBg = 'bg-emerald-500';
+            } else if (degree === 90) {
+                angleType = 'કાટકોણ (Right)';
+                defText = 'જે ખૂણાનું માપ બરાબર 90° હોય તેને કાટકોણ કહેવાય છે. તે અંગ્રેજી "L" જેવો દેખાય છે.';
+                badgeBg = 'bg-indigo-600';
+            } else if (degree < 180) {
+                angleType = 'ગુરુકોણ (Obtuse)';
+                defText = 'જે ખૂણાનું માપ 90° થી વધુ અને 180° થી ઓછું હોય તેને ગુરુકોણ કહેવાય છે. જેમ કે ૧૧૦°, ૧૩૦°.';
+                badgeBg = 'bg-pink-600';
+            } else if (degree === 180) {
+                angleType = 'સરળકોણ (Straight)';
+                defText = 'જે ખૂણાનું માપ બરાબર 180° હોય અને બંને કાંટા/ભુજ સીધી રેખા બનાવે તેને સરળકોણ કહેવાય.';
+                badgeBg = 'bg-teal-500';
+            } else if (degree < 360) {
+                angleType = 'વિપરીતકોણ (Reflex)';
+                defText = 'જે ખૂણાનું માપ 180° થી વધુ અને 360° થી ઓછું હોય તેને વિપરીતકોણ કહે છે.';
+                badgeBg = 'bg-amber-500';
+            } else {
+                angleType = 'પૂર્ણકોણ (Complete)';
+                defText = 'એક સંપૂર્ણ ૩૬૦ અંશનું પરિભ્રમણ પૂર્ણ થતાં રચાતા ખૂણાને પૂર્ણકોણ કહેવાય છે.';
+                badgeBg = 'bg-purple-600';
+            }
+
+            const badge = document.getElementById('angleTypeBadge');
+            badge.innerText = angleType;
+            badge.className = `${badgeBg} text-white px-3 py-1 rounded-lg text-xs font-black uppercase shadow-lg`;
+            document.getElementById('angleTypeDesc').innerText = defText;
+        }
+
+        // Clock Angle Calculator Render Engine
+        function updateClockAngle(hour) {
+            const displayTime = document.getElementById('clockTimeVal');
+            const displayAngle = document.getElementById('clockAngleVal');
+            displayTime.innerText = hour + ":00 વાગ્યે";
+
+            // Each hour corresponds to 30 degrees (360 / 12 = 30)
+            const angle = hour <= 6 ? hour * 30 : (12 - hour) * 30;
+            let type = '';
+            if (angle < 90) type = ' (લઘુકોણ)';
+            else if (angle === 90) type = ' (કાટકોણ)';
+            else if (angle < 180) type = ' (ગુરુકોણ)';
+            else type = ' (સરળકોણ)';
+
+            displayAngle.innerText = angle + "°" + type;
+
+            drawClock(hour);
+        }
+
+        function drawClock(hour) {
+            const svg = document.getElementById('clockSvg');
+            svg.innerHTML = ''; // Reset clock
+
+            const cx = 100;
+            const cy = 100;
+            const radius = 80;
+
+            // Outer dial
+            const dial = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+            dial.setAttribute('cx', cx);
+            dial.setAttribute('cy', cy);
+            dial.setAttribute('r', radius);
+            dial.setAttribute('fill', '#0f172a');
+            dial.setAttribute('stroke', '#6366f1');
+            dial.setAttribute('stroke-width', '4');
+            svg.appendChild(dial);
+
+            // Numbers 12, 3, 6, 9
+            const textNumbers = [
+                { x: 93, y: 38, text: "12" },
+                { x: 165, y: 105, text: "3" },
+                { x: 96, y: 172, text: "6" },
+                { x: 26, y: 105, text: "9" }
+            ];
+
+            textNumbers.forEach(n => {
+                const text = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+                text.setAttribute('x', n.x);
+                text.setAttribute('y', n.y);
+                text.setAttribute('fill', '#94a3b8');
+                text.setAttribute('font-size', '12');
+                text.setAttribute('font-weight', 'bold');
+                text.textContent = n.text;
+                svg.appendChild(text);
+            });
+
+            // Center Pin
+            const pin = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+            pin.setAttribute('cx', cx);
+            pin.setAttribute('cy', cy);
+            pin.setAttribute('r', '5');
+            pin.setAttribute('fill', '#f43f5e');
+            svg.appendChild(pin);
+
+            // Hour needle coordinates (based on 30 degrees per hour)
+            const hrRad = ((hour * 30 - 90) * Math.PI) / 180;
+            const hx = cx + 45 * Math.cos(hrRad);
+            const hy = cy + 45 * Math.sin(hrRad);
+
+            // Minute needle coordinates (stays at 12, which is -90 degrees)
+            const mx = cx;
+            const my = cy - 60;
+
+            // Hour Hand
+            const hHand = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+            hHand.setAttribute('x1', cx);
+            hHand.setAttribute('y1', cy);
+            hHand.setAttribute('x2', hx);
+            hHand.setAttribute('y2', hy);
+            hHand.setAttribute('stroke', '#f43f5e');
+            hHand.setAttribute('stroke-width', '4');
+            hHand.setAttribute('stroke-linecap', 'round');
+            svg.appendChild(hHand);
+
+            // Minute Hand
+            const mHand = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+            mHand.setAttribute('x1', cx);
+            mHand.setAttribute('y1', cy);
+            mHand.setAttribute('x2', mx);
+            mHand.setAttribute('y2', my);
+            mHand.setAttribute('stroke', '#38bdf8');
+            mHand.setAttribute('stroke-width', '3');
+            mHand.setAttribute('stroke-linecap', 'round');
+            svg.appendChild(mHand);
+        }
+
+        // MCQ grading evaluation
+        function submitQuiz() {
+            let score = 0;
+            const mcqCards = document.querySelectorAll('.mcq-card');
+
+            mcqCards.forEach((card, idx) => {
+                const qNum = idx + 1;
+                const correctAns = card.getAttribute('data-correct');
+                const selectedRadio = document.querySelector(`input[name="mcq${qNum}"]:checked`);
+                
+                card.querySelectorAll('label').forEach(lbl => {
+                    lbl.classList.remove('border-emerald-500', 'bg-emerald-50', 'border-rose-500', 'bg-rose-50');
+                });
+
+                if (selectedRadio) {
+                    const userVal = selectedRadio.value;
+                    const labels = card.querySelectorAll('label');
+
+                    if (userVal === correctAns) {
+                        score++;
+                        labels.forEach(lbl => {
+                            if(lbl.textContent.includes(`(${correctAns})`)) {
+                                lbl.classList.add('border-emerald-500', 'bg-emerald-50');
+                            }
+                        });
+                    } else {
+                        labels.forEach(lbl => {
+                            if(lbl.textContent.includes(`(${userVal})`)) {
+                                lbl.classList.add('border-rose-500', 'bg-rose-50');
+                            }
+                            if(lbl.textContent.includes(`(${correctAns})`)) {
+                                lbl.classList.add('border-emerald-500', 'bg-emerald-50');
+                            }
+                        });
+                    }
+                } else {
+                    const labels = card.querySelectorAll('label');
+                    labels.forEach(lbl => {
+                        if(lbl.textContent.includes(`(${correctAns})`)) {
+                            lbl.classList.add('border-emerald-300', 'bg-emerald-50/50');
+                        }
+                    });
+                }
+            });
+
+            const scoreEl = document.getElementById('quizScore');
+            scoreEl.innerText = `${score} / 10`;
+            scoreEl.classList.remove('text-indigo-400', 'text-emerald-400', 'text-rose-400');
+            if (score >= 8) {
+                scoreEl.classList.add('text-emerald-400');
+            } else if (score >= 5) {
+                scoreEl.classList.add('text-indigo-400');
+            } else {
+                scoreEl.classList.add('text-rose-400');
+            }
+        }
+
+        // Onload init
+        window.onload = function() {
+            renderGeometryLab(45);
+            drawClock(3);
+        }
+    </script>
+</body>
+</html></a>
